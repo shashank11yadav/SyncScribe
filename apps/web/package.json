@@ -12,14 +12,14 @@
   },
   "dependencies": {
     "@auth/drizzle-adapter": "^1.11.3",
-    "@hocuspocus/provider": "^4.10.0",
+    "@hocuspocus/provider": "^4.11.0",
     "@syncscribe/db": "*",
     "@syncscribe/editor": "*",
     "@syncscribe/shared": "*",
-    "@tiptap/react": "^3.35.2",
+    "@tiptap/react": "^3.35.3",
     "drizzle-orm": "^0.45.4",
-    "lucide-react": "^1.91.0",
-    "next": "^16.5.1",
+    "lucide-react": "^1.94.0",
+    "next": "^16.5.3",
     "next-auth": "5.0.0-beta.32",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
@@ -29,9 +29,9 @@
   },
   "devDependencies": {
     "@axe-core/playwright": "^4.14.1",
-    "@playwright/test": "^1.66.0",
+    "@playwright/test": "^1.66.1",
     "@tailwindcss/postcss": "^4.3.5",
-    "@types/react": "^19.3.3",
+    "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
     "tailwindcss": "^4.3.5"
   }
